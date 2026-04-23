@@ -5,3 +5,26 @@ h1 {
 body {
       background-color: #00d9ff; font-size: 16px; 
 }
+.hero {
+ background-color: #1ce092;
+ background-image: url('https://img.freepik.com/foto-gratis/fondo-hecho-ladrillos_23-2148742475.jpg?semt=ais_hybrid&w=740&q=80');
+ background-size: cover;
+  background-position: center;
+  height:1000px;
+}
+.caja {
+    width: 300px;
+ height: 200px;
+ /* Padding (arriba | derecha | abajo | izquierda) */
+ padding: 20px; /* los 4 lados iguales */
+ padding: 10px 20px; /* vertical | horizontal */
+ padding-top: 10px;
+ border: 6px solid #A78BFA;
+ border-radius: 8px;
+ margin: 0 auto; /* centrar horizontalmente */
+ margin-bottom: 24px;
+ box-sizing: border-box;
+}
+body{
+    background-color: #8bfa9a; font-size: 16px;
+}
